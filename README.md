@@ -80,5 +80,5 @@ https://note-ally-6jq5.vercel.app/
 
 ## 📧 Contact
 
-Created by **Sarthak207**  
-📩 Email: sarthakpardeshi207@gmail.com
+Created by **Shivam**  
+📩 Email: kumarshivam63834@gmail.com
